@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+ai_env/
+
+# Models (optional – keep if repo size allows)
+*.h5
+*.keras
+
+# Temp files
+temp_uploads/
+.env
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

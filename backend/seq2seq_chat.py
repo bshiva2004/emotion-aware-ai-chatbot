@@ -1,5 +1,6 @@
 import numpy as np
 import pickle
+import re
 from tensorflow.keras.models import load_model
 from tensorflow.keras.preprocessing.sequence import pad_sequences
 
@@ -24,39 +25,72 @@ start_token_id = word_index["startseq"]
 end_token_id = word_index["endseq"]
 
 # ======================================================
+# TEXT NORMALIZATION
+# ======================================================
+def normalize(text):
+
+    text = text.lower()
+    text = re.sub(r"[^\w\s]", "", text)  # remove punctuation
+    text = text.strip()
+
+    return text
+
+
+# ======================================================
 # 2. LOAD HIGH-PRIORITY QA SEED DATA
 # ======================================================
 qa_dict = {}
 
 with open("data/qa_seed.txt", "r", encoding="utf-8") as f:
+
     for line in f:
+
+        line = line.strip()
+
+        if not line:
+            continue
+
         if "|" in line:
-            q, a = line.lower().split("|", 1)
-            qa_dict[q.strip()] = a.strip()
 
+            q, a = line.split("|", 1)
+
+            q = normalize(q)
+            a = a.strip()
+
+            qa_dict[q] = a
+
+
+# ======================================================
+# SEED ANSWER MATCHER
+# ======================================================
 def get_seed_answer(user_input):
-    """
-    Priority matcher:
-    1. Exact match
-    2. Soft substring match
-    """
-    user_input = user_input.lower().strip()
 
-    # Exact match
+    user_input = normalize(user_input)
+
+    # 1️⃣ exact match
     if user_input in qa_dict:
         return qa_dict[user_input]
 
-    # Soft match
+    # 2️⃣ substring match
     for q in qa_dict:
-        if q in user_input or user_input in q:
+
+        if user_input == q:
+            return qa_dict[q]
+
+        if user_input in q:
+            return qa_dict[q]
+
+        if q in user_input:
             return qa_dict[q]
 
     return None
+
 
 # ======================================================
 # 3. SEQ2SEQ DECODE FUNCTION
 # ======================================================
 def decode_sequence(input_text):
+
     seq = tokenizer.texts_to_sequences([input_text.lower()])
     seq = pad_sequences(seq, maxlen=max_q_len, padding="post")
 
@@ -69,6 +103,7 @@ def decode_sequence(input_text):
     decoded_words = []
 
     for _ in range(max_a_len):
+
         output_tokens, h, c = decoder_model.predict(
             [target_seq] + states, verbose=0
         )
@@ -86,6 +121,37 @@ def decode_sequence(input_text):
 
     return " ".join(decoded_words)
 
+
+# ======================================================
+# 4. CHAT LOOP (PRIORITY → MODEL)
+# ======================================================
+if __name__ == "__main__":
+
+    print("🤖 Chatbot ready (type 'exit' to quit)")
+
+    while True:
+
+        user_input = input("You: ").strip().lower()
+
+        if user_input == "exit":
+            print("Bot: goodbye 👋")
+            break
+
+        # 1️⃣ Priority QA seed
+        seed_reply = get_seed_answer(user_input)
+
+        if seed_reply:
+            reply = seed_reply
+
+        else:
+            # 2️⃣ Seq2Seq model fallback
+            reply = decode_sequence(user_input)
+
+        # 3️⃣ Final safety fallback
+        if reply.strip() == "":
+            reply = "i am not sure, but i am listening."
+
+        print("Bot:", reply)
 # ======================================================
 # 4. CHAT LOOP (PRIORITY → MODEL)
 # ======================================================
@@ -115,28 +181,3 @@ def decode_sequence(input_text):
 # ======================================================
 # 4. CHAT LOOP (PRIORITY → MODEL)
 # ======================================================
-if __name__ == "__main__":
-
-    print("🤖 Chatbot ready (type 'exit' to quit)")
-
-    while True:
-        user_input = input("You: ").strip().lower()
-
-        if user_input == "exit":
-            print("Bot: goodbye 👋")
-            break
-
-        # 1️⃣ Priority QA seed
-        seed_reply = get_seed_answer(user_input)
-
-        if seed_reply:
-            reply = seed_reply
-        else:
-            # 2️⃣ Seq2Seq model fallback
-            reply = decode_sequence(user_input)
-
-        # 3️⃣ Final safety fallback
-        if reply.strip() == "":
-            reply = "i am not sure, but i am listening."
-
-        print("Bot:", reply)

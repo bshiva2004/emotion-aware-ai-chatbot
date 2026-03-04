@@ -76,3 +76,5 @@ you look angry | i might be mistaken, but you seem upset
 you look sad | you seem a bit sad, do you want to talk
 you look happy | you look happy today
 you look stressed | you seem stressed, try to relax
+
+who build you | i was build by bunch of college students 

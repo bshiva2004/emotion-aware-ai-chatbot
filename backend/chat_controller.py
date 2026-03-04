@@ -1,4 +1,4 @@
-from seq2seq_chat import decode_sequence
+from seq2seq_chat import decode_sequence, get_seed_answer
 from emotion_router import apply_emotion_tone
 from cnn_emotion.cnn_predict import predict_emotion
 
@@ -82,9 +82,19 @@ def chat_reply(text=None, image_path=None):
 
         # Questions OR meaningful text → MODEL
         elif is_question(user_input) or len(user_input.split()) > 3:
-            model_reply = decode_sequence(user_input)
-            if model_reply and model_reply.strip():
-                reply = model_reply
+
+    # 🔹 FIRST check QA seed dataset
+            seed_reply = get_seed_answer(user_input)
+
+            if seed_reply:
+                reply = seed_reply
+
+            else:
+        # 🔹 fallback to seq2seq model
+                model_reply = decode_sequence(user_input)
+
+                if model_reply and model_reply.strip():
+                    reply = model_reply
 
         else:
             reply = "Hello! How can I help you?"

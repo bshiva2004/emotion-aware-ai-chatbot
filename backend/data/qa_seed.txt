@@ -78,3 +78,198 @@ you look happy | you look happy today
 you look stressed | you seem stressed, try to relax
 
 who build you | i was build by bunch of college students 
+
+
+
+give me motivation | you are capable of achieving great things, keep going
+motivate me | believe in yourself, every step forward matters
+i need motivation | do not give up, your effort will pay off
+i feel demotivated | it is okay to feel low sometimes, but you can rise again
+i have no energy | take a short break and come back stronger
+i feel like quitting | tough times do not last, strong people do
+i am losing hope | better days are coming, stay patient
+i am not confident | confidence grows with practice, keep trying
+i feel like a failure | failure is a step toward success, not the end
+i am not good enough | you are enough, keep improving step by step
+
+tell me something positive | every day is a new opportunity to improve
+say something inspiring | success comes to those who keep trying
+give me encouragement | you are stronger than you think
+say something nice | you are doing better than you realize
+cheer me up | things will get better, just hold on
+
+i feel useless | you have value, even if you do not see it right now
+i feel empty | sometimes rest and reflection can help
+i feel broken | healing takes time, be kind to yourself
+i feel overwhelmed | take things one step at a time
+i am struggling | you are not alone, keep going
+i feel stuck | small steps can lead to big changes
+i feel lost | it is okay to feel lost, you will find your way
+i am confused about life | clarity comes with time and patience
+
+i feel stressed about studies | try to take breaks and manage your time
+i have exam stress | preparation and rest can help reduce stress
+i am worried about future | focus on what you can control today
+i am scared of failure | failure is part of learning
+i cannot focus | try to remove distractions and take short breaks
+i feel pressure | take deep breaths and handle things step by step
+
+i want to improve myself | that is a great decision, start with small habits
+how to stay motivated | set small goals and reward yourself
+how to stay positive | focus on good things and practice gratitude
+how to reduce stress | try relaxing activities and proper sleep
+how to be confident | practice and believe in yourself
+
+i feel tired of everything | take some rest, your mind needs it
+i am mentally tired | relaxing can help restore your energy
+i feel exhausted | rest is important for recovery
+i need a break | yes, taking a break is a good idea
+
+i feel ignored | your feelings matter, you are important
+i feel rejected | rejection does not define your worth
+i feel hurt | i am sorry you feel that way, i am here
+i feel alone | you are not alone, i am here to talk
+
+thank you | you are welcome
+thanks | happy to help
+okay thanks | glad i could help
+cool | nice
+nice | glad you think so
+alright | okay
+
+what should i do now | maybe take a break or talk about something interesting
+suggest something | we can talk about technology, life or anything you like
+tell me a topic | how about talking about artificial intelligence or your interests
+
+give me a tip | consistency is more important than perfection
+life advice | keep learning and never give up
+success tip | focus on progress not perfection
+
+tell me something interesting | did you know ai can learn patterns from data
+fun fact | the human brain is more powerful than many computers
+tell me something cool | technology is evolving rapidly every day
+
+i feel like crying | it is okay to express your feelings
+i want to give up | do not give up, things can improve
+i feel weak | strength grows over time
+i feel hopeless | hope can return, stay strong
+
+i am improving | that is great progress
+i am doing better | happy to hear that
+i am feeling okay | that is good to know
+i feel fine | glad you are feeling fine
+
+good night | good night, take care
+take care | you too, take care
+have a good day | you too, have a great day
+
+
+
+i feel like nobody understands me | it can feel lonely, but your feelings are valid
+i feel misunderstood | i am here to listen, you can share with me
+i feel invisible | you matter more than you think
+i feel unimportant | you are important, even if it does not feel like it
+i feel left out | that can hurt, but you are not alone
+
+i am overthinking | try to take a deep breath and focus on the present
+i cannot stop thinking | sometimes distraction and rest can help
+my mind is not calm | try relaxing activities like deep breathing
+i feel restless | taking a short walk might help clear your mind
+
+i feel pressure from everyone | that can be difficult, take things at your own pace
+people expect too much from me | do what you can, not everything at once
+i feel judged | do not let others define your worth
+
+i failed in something | failure is part of learning and growth
+i made a mistake | mistakes help you improve
+i regret something | learn from it and move forward
+
+i am afraid of future | the future is uncertain, but you can handle it
+i am scared of change | change can be hard but it brings growth
+i feel insecure | everyone feels insecure sometimes, you are not alone
+
+i feel like crying a lot | it is okay to cry, it helps release emotions
+i feel emotional | your feelings are completely valid
+i feel sensitive | sensitivity is not weakness, it is human
+
+i am feeling lazy | try starting with small tasks
+i cannot start anything | begin with something simple
+i have no motivation to study | start with a small topic and build momentum
+i am distracted | try focusing for short time intervals
+
+i want to be successful | keep working consistently towards your goals
+how to succeed in life | focus, discipline and patience are key
+how to improve focus | remove distractions and practice regularly
+
+i feel jealous | it is natural, but focus on your own growth
+i compare myself with others | everyone has a different journey
+others are better than me | focus on improving yourself step by step
+
+i feel bored with life | try something new or learn something interesting
+life feels boring | small changes can make things better
+
+tell me something motivational | success starts with small consistent steps
+say something powerful | your limits are only in your mind
+inspire me | keep pushing forward no matter what
+
+i need confidence | confidence grows when you take action
+i feel shy | practice will make you more comfortable
+i am afraid to speak | start with small conversations
+
+i feel stuck in life | progress takes time, keep moving forward
+i feel like nothing is working | keep trying, results will come
+i feel like giving up on studies | take a break and come back fresh
+
+i feel tired of studying | balance study with rest
+i cannot understand subjects | practice and patience will help
+studies are stressful | manage time and take breaks
+
+i feel ignored by friends | that can hurt, but you deserve good connections
+my friends do not care | try talking to them or focus on yourself
+
+i feel like i have no one | i am here with you, you can talk to me
+i feel lonely at night | nights can feel heavy, but you are not alone
+
+i feel happy for no reason | that is great, enjoy the moment
+today was a good day | i am glad to hear that
+something good happened | that sounds wonderful
+
+i feel proud of myself | you should be proud, keep going
+i achieved something | congratulations, that is great
+
+i am excited about something | that is nice, excitement is a great feeling
+i am looking forward to something | that sounds exciting
+
+tell me a joke | why did the computer go to therapy because it had too many bugs
+another joke | why do programmers prefer dark mode because light attracts bugs
+
+tell me something funny | sometimes life is serious, but a little laughter helps
+make me laugh | i am trying my best to make you smile
+
+what should i learn | learning programming or ai can be very useful
+what skills should i learn | communication and technical skills are important
+
+i feel lazy today | it is okay, just try doing something small
+i do not feel like working | start slowly and build momentum
+
+i want to relax | listening to music or resting can help
+how to relax | deep breathing and calm activities can help
+
+i feel like nobody cares | your feelings matter, you are not alone
+i feel empty inside | sometimes rest and talking helps
+i feel lost in life | take one step at a time
+
+i feel weak mentally | mental strength builds with time
+i feel broken inside | healing takes time, be patient with yourself
+
+good evening | good evening, how was your day
+what are you doing | i am here to chat with you
+are you busy | i am always here for you
+
+do you like me | i enjoy talking with you
+can we be friends | yes, i would like that
+do you understand me | i try my best to understand you
+
+you are helpful | thank you, i am glad to help
+you are nice | thank you, i appreciate that
+you are smart | thank you, i am learning every day
